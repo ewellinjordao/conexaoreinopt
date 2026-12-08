@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Igreja Conexão Reino · Coimbra — Enquanto Ele não vem, nós vamos!</title>
+<meta name="description" content="Igreja Conexão Reino em Antanhol, Coimbra. Culto aos domingos 10h30, estudo bíblico às segundas 19h30, Reino nas Ruas às terças 18h e Culto Tenda às quartas 20h.">
+<meta name="theme-color" content="#1e1612">
+
+<!-- Partilha (Open Graph). A PREENCHER depois de publicar: troque https://SEU-LINK.netlify.app pelo endereço final do site. -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Igreja Conexão Reino">
+<meta property="og:title" content="Igreja Conexão Reino · Coimbra">
+<meta property="og:description" content="Enquanto Ele não vem, nós vamos! Horários, como chegar e tudo para a sua primeira visita.">
+<meta property="og:url" content="https://SEU-LINK.netlify.app/">
+<meta property="og:image" content="https://SEU-LINK.netlify.app/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logótipo da Igreja Conexão Reino">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/logo-conexao-reino.png">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Church","name":"Igreja Conexão Reino",
+ "slogan":"Enquanto Ele não vem, nós vamos!",
+ "address":{"@type":"PostalAddress","streetAddress":"Estrada da Ponte 11, Armazém A","addressLocality":"Antanhol, Coimbra","addressCountry":"PT"}}
+</script>
+
+<style>
+:root{
+  --escuro:#1e1612; --laranja:#db672b; --castanho:#a16b45; --bege:#ead6c2; --creme:#fffcf9;
+  --fundo:#1e1612;
+  --sup:rgba(255,252,249,.035);          /* superfície dos cartões */
+  --sup2:rgba(255,252,249,.06);
+  --linha:rgba(234,214,194,.1);
+  --suave:rgba(234,214,194,.74);         /* ≈ 7.5:1 no fundo */
+  --mudo:rgba(234,214,194,.58);          /* ≈ 5:1 no fundo, só texto pequeno secundário */
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --raio:24px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;color-scheme:dark;scroll-behavior:smooth}
+body{margin:0;background:var(--fundo);color:var(--creme);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden;font-feature-settings:"tnum" 0}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:2px solid var(--bege);outline-offset:3px;border-radius:14px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.num{font-variant-numeric:tabular-nums}
+
+.col{width:100%;max-width:520px;margin:0 auto;padding:0 20px}
+@media (max-width:370px){.col{padding:0 16px}}
+
+/* Rótulo pequeno, espaçado */
+.eyebrow{margin:0;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--mudo)}
+.titulo{margin:8px 0 0;font-size:1.75rem;font-weight:600;letter-spacing:-.025em;line-height:1.12}
+.titulo i{white-space:nowrap;font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.12em;letter-spacing:0;color:var(--laranja)}
+.secao{padding:56px 0 0}
+
+/* ============ HERO ============ */
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:max(56px,env(safe-area-inset-top)) 0 40px;text-align:center}
+.hero::before{ /* foco de luz único, como num palco */
+  content:"";position:absolute;inset:0;z-index:-2;
+  background:
+    radial-gradient(48% 52% at 50% -4%, rgba(219,103,43,.42), rgba(219,103,43,.08) 55%, transparent 75%),
+    linear-gradient(180deg, rgba(0,0,0,.25), transparent 30%);
+}
+.hero::after{ /* padrão dos R, quase invisível */
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:url("assets/padrao-r.png") center top/108px auto repeat;opacity:.035;
+  -webkit-mask-image:radial-gradient(70% 60% at 50% 20%,#000,transparent);mask-image:radial-gradient(70% 60% at 50% 20%,#000,transparent);
+}
+.hero .logo{width:min(196px,54vw);margin:0 auto}
+.hero .eyebrow{margin-top:34px}
+.slogan{margin:14px 0 0;font-size:1.82rem;text-wrap:balance;font-weight:600;letter-spacing:-.035em;line-height:1.05}
+.slogan i{display:block;margin-top:2px;font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.3em;letter-spacing:-.01em;color:var(--laranja)}
+.boas{margin:16px auto 0;max-width:28ch;color:var(--suave);font-size:1rem}
+.ctas{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:28px}
+@media (min-width:400px){.slogan{font-size:2.2rem}}
+@media (min-width:700px){.slogan{font-size:2.5rem}}
+
+/* Botões */
+.btn{appearance:none;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border:0;border-radius:999px;transition:transform .2s,background-color .2s,color .2s}
+.btn:active{transform:scale(.98)}
+.btn-bege{background:var(--bege);color:var(--escuro)}
+.btn-bege:hover{background:var(--creme)}
+.btn-escuro{background:var(--escuro);color:var(--creme)}
+.btn-escuro:hover{background:#2a1f19}
+.lnk{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;font-weight:600;color:var(--bege);text-decoration:none}
+.lnk:hover{color:var(--creme)}
+.lnk svg{transition:transform .2s}
+.lnk:hover svg{transform:translateX(3px)}
+
+/* ============ PRÓXIMO ENCONTRO (laranja vivo) ============ */
+.prox{position:relative;isolation:isolate;overflow:hidden;margin-top:8px;padding:24px;border-radius:28px;background:var(--laranja);color:var(--escuro);
+  box-shadow:0 30px 60px -30px rgba(219,103,43,.7)}
+.prox::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(80% 70% at 100% 0%,rgba(255,252,249,.3),transparent 60%)}
+.prox-topo{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.prox .eyebrow{color:rgba(30,22,18,.78)}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;background:rgba(30,22,18,.92);color:var(--creme);font-size:.78rem;font-weight:700;white-space:nowrap}
+.chip::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--laranja)}
+.chip.vivo::before{animation:pulsar 1.6s ease-in-out infinite}
+@keyframes pulsar{50%{opacity:.2}}
+.prox-quando{margin:18px 0 0;font-size:2.4rem;font-weight:700;letter-spacing:-.04em;line-height:1}
+.prox-nome{margin:10px 0 0;font-size:1.15rem;font-weight:700;letter-spacing:-.01em}
+.prox-local{margin:2px 0 0;font-size:.92rem;font-weight:500;color:rgba(30,22,18,.8)}
+.prox-rodape{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:20px}
+.prox .btn{min-height:46px;padding:0 20px;font-size:.92rem}
+.prox :focus-visible{outline-color:var(--escuro)}
+.esp{display:flex;gap:10px;margin:14px 2px 0;font-size:.88rem;color:var(--suave)}
+.esp b{color:var(--creme);font-weight:700}
+.esp svg{flex:none;margin-top:4px;color:var(--laranja)}
+.esp[hidden]{display:none}
+.pre{font-style:italic;color:var(--laranja);border-bottom:1px dashed currentColor;white-space:nowrap}
+
+/* ============ ACESSOS ============ */
+.acessos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
+.ac{appearance:none;font:inherit;color:var(--creme);text-decoration:none;cursor:pointer;text-align:left;
+  display:flex;flex-direction:column;justify-content:space-between;gap:22px;min-height:118px;padding:18px;border-radius:22px;
+  background:var(--sup);border:1px solid var(--linha);transition:background-color .2s,border-color .2s}
+.ac:hover{background:var(--sup2)}
+.ac[aria-expanded="true"]{border-color:rgba(219,103,43,.7);background:rgba(219,103,43,.08)}
+.ac-topo{display:flex;justify-content:space-between;align-items:center;color:var(--laranja)}
+.ac-topo .seta{color:var(--mudo);transition:transform .25s}
+.ac[aria-expanded="true"] .seta{transform:rotate(45deg)}
+.ac b{display:block;font-weight:600;font-size:.98rem;letter-spacing:-.01em;line-height:1.25}
+.ac small{display:block;margin-top:2px;font-size:.8rem;color:var(--mudo)}
+
+.painel{margin-top:10px;padding:22px;border-radius:22px;background:var(--sup2);border:1px solid var(--linha)}
+.painel[hidden]{display:none}
+.painel h3{margin:0;font-size:1.1rem;font-weight:600;letter-spacing:-.01em}
+.painel p{margin:6px 0 0;color:var(--suave);font-size:.95rem}
+.painel .btn{margin-top:18px;width:100%}
+.dado{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding-top:14px;border-top:1px solid var(--linha)}
+.dado .eyebrow{font-size:.66rem}
+.dado code{display:block;margin-top:2px;font:600 .98rem/1.35 var(--sans);word-break:normal;overflow-wrap:break-word}
+.copiar{appearance:none;flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(234,214,194,.3);background:transparent;color:var(--bege);font:600 .86rem var(--sans);cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.copiar:hover:not(:disabled){border-color:var(--bege)}
+.copiar:disabled{opacity:.35;cursor:not-allowed}
+.copiar.ok{background:var(--bege);color:var(--escuro);border-color:var(--bege)}
+
+/* ============ PROGRAMAÇÃO ============ */
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:22px;padding:4px;border-radius:999px;background:rgba(0,0,0,.28);border:1px solid var(--linha)}
+.seg button{appearance:none;min-height:44px;border:0;border-radius:999px;background:transparent;color:var(--suave);font:600 .92rem var(--sans);cursor:pointer;transition:background-color .2s,color .2s}
+.seg button[aria-selected="true"]{background:var(--bege);color:var(--escuro)}
+.lista{list-style:none;margin:10px 0 0;padding:0}
+.lista li{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;padding:16px 12px;margin:0 -12px;border-radius:18px;position:relative}
+.lista li + li::before{content:"";position:absolute;left:12px;right:12px;top:0;height:1px;background:var(--linha)}
+.lista li.ativo::before,.lista li.ativo + li::before{display:none}
+.quando{line-height:1.1}
+.quando b{display:block;font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mudo)}
+.quando span{display:block;margin-top:5px;font-size:1.05rem;font-weight:600;letter-spacing:-.01em}
+.data b{color:var(--creme);font-size:1.35rem;letter-spacing:-.02em;text-transform:none}
+.data span{margin-top:3px;font-size:.72rem;font-weight:600;letter-spacing:.06em;color:var(--mudo);text-transform:uppercase}
+.oque{min-width:0}
+.oque b{display:block;font-weight:600;letter-spacing:-.01em}
+.oque small{display:block;font-size:.84rem;color:var(--mudo)}
+.selo{font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;border-radius:999px;border:1px solid rgba(219,103,43,.6);color:var(--laranja);white-space:nowrap}
+.selo-foi{border-color:var(--linha);color:var(--mudo)}
+/* Próximo da lista em laranja vivo */
+.lista li.ativo{background:var(--laranja);color:var(--escuro)}
+.lista li.ativo .quando b,.lista li.ativo .oque small,.lista li.ativo .data span{color:rgba(30,22,18,.75)}
+.lista li.ativo .data b{color:var(--escuro)}
+.lista li.ativo .selo{background:var(--escuro);border-color:var(--escuro);color:var(--creme)}
+.lista li.ativo .pre{color:var(--escuro)}
+.lista li.passou{opacity:.42}
+.lista li.passou .oque b{text-decoration:line-through;text-decoration-thickness:1px}
+.nota{margin:16px 0 0;font-size:.84rem;color:var(--mudo)}
+
+/* ============ PRIMEIRA VEZ (cartão bege) ============ */
+/* ============ AVALIAÇÃO NO GOOGLE ============ */
+.avaliar{display:flex;align-items:center;gap:16px;padding:20px;border-radius:24px;background:var(--sup);border:1px solid var(--linha);text-decoration:none;color:var(--creme);transition:background-color .2s,border-color .2s}
+.avaliar:hover{background:var(--sup2);border-color:rgba(219,103,43,.5)}
+.avaliar .estrelas{display:flex;gap:2px;color:var(--laranja)}
+.avaliar .tx{flex:1;min-width:0}
+.avaliar b{display:block;margin-top:6px;font-weight:600;letter-spacing:-.01em;line-height:1.3}
+.avaliar small{display:block;margin-top:2px;font-size:.84rem;color:var(--mudo)}
+.avaliar .ir{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--bege);color:var(--escuro);transition:transform .2s}
+.avaliar:hover .ir{transform:translateX(3px)}
+.bege{position:relative;isolation:isolate;overflow:hidden;padding:30px 24px 26px;border-radius:28px;background:var(--bege);color:var(--escuro)}
+.bege::after{content:"";position:absolute;right:-70px;bottom:-60px;z-index:-1;width:230px;height:230px;background:url("assets/favicon-192.png") center/contain no-repeat;opacity:.1;filter:grayscale(1) brightness(.4)}
+.bege .eyebrow{color:#7a4a2c}
+.bege .titulo i{color:#a84f1e}
+.passos{list-style:none;margin:20px 0 0;padding:0;counter-reset:p}
+.passos li{display:grid;grid-template-columns:30px 1fr;gap:12px;padding:13px 0;border-top:1px solid rgba(30,22,18,.12);font-weight:500;line-height:1.5}
+.passos li:first-child{border-top:0}
+.passos li::before{counter-increment:p;content:"0" counter(p);font-size:.78rem;font-weight:800;letter-spacing:.06em;color:#a84f1e;padding-top:2px}
+.passos strong{font-weight:800}
+.bege .btn{margin-top:18px;width:100%}
+.bege :focus-visible{outline-color:var(--escuro)}
+
+/* ============ RODAPÉ ============ */
+footer{position:relative;isolation:isolate;margin-top:64px;padding:44px 0 calc(40px + env(safe-area-inset-bottom));border-top:1px solid var(--linha);text-align:center;overflow:hidden}
+footer::before{content:"";position:absolute;inset:0;z-index:-1;background:url("assets/padrao-coroas.png") center bottom/250px auto repeat-x;opacity:.05;
+  -webkit-mask-image:linear-gradient(transparent,#000);mask-image:linear-gradient(transparent,#000)}
+.redes{display:flex;justify-content:center;gap:12px;margin:0;padding:0;list-style:none}
+.redes a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid rgba(234,214,194,.2);color:var(--bege);transition:border-color .2s,color .2s}
+.redes a:hover{border-color:var(--laranja);color:var(--laranja)}
+.redes li[hidden]{display:none}
+.arroba{margin:12px 0 0;font-size:.86rem;color:var(--mudo)}
+.morada{display:inline-flex;align-items:center;min-height:44px;margin-top:18px;color:var(--suave);font-size:.9rem;text-decoration:underline;text-decoration-color:rgba(234,214,194,.3);text-underline-offset:4px}
+.copy{margin:2px 0 0;font-size:.8rem;color:var(--mudo)}
+.simbolo{width:34px;margin:22px auto 0;opacity:.9}
+
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));z-index:9;transform:translate(-50%,16px);opacity:0;pointer-events:none;padding:10px 18px;border-radius:999px;background:var(--bege);color:var(--escuro);font-weight:700;font-size:.9rem;transition:opacity .25s,transform .25s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* Entrada suave */
+.surge{animation:surge .8s cubic-bezier(.2,.7,.2,1) both}
+.surge.d1{animation-delay:.08s}.surge.d2{animation-delay:.16s}.surge.d3{animation-delay:.24s}.surge.d4{animation-delay:.32s}
+@keyframes surge{from{opacity:0;transform:translateY(14px)}}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-mais" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 6v12M6 12h12"/></symbol>
+  <symbol id="i-sai" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 16L16 8M9 8h7v7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-cor" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 20s-7.5-4.6-9.2-9.4C1.7 7.4 3.9 4.5 7 4.5c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.1 0 5.3 2.9 4.2 6.1C19.5 15.4 12 20 12 20z"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 20 12z"/></symbol>
+  <symbol id="i-brilho" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+  <symbol id="i-estrela" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L3.4 9.1l6-.8z"/></symbol>
+</defs></svg>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="col">
+    <h1 class="sr-only">Igreja Conexão Reino, em Antanhol, Coimbra</h1>
+    <img class="logo surge" src="assets/logo-conexao-reino.png" width="640" height="292" alt="Conexão Reino">
+    <p class="eyebrow surge d1">Igreja em Coimbra · Portugal</p>
+    <p class="slogan surge d2">Enquanto Ele não vem, <i>nós vamos!</i></p>
+    <p class="boas surge d3">Seja bem-vindo. Vai ser uma alegria receber você.</p>
+    <div class="ctas surge d4">
+      <a class="btn btn-bege" href="#visita">Planeje sua visita</a>
+    </div>
+  </div>
+</header>
+
+<main class="col">
+
+  <!-- PRÓXIMO ENCONTRO -->
+  <section aria-labelledby="proxRot">
+    <div class="prox" aria-live="polite">
+      <div class="prox-topo">
+        <p class="eyebrow" id="proxRot">Próximo encontro</p>
+        <span class="chip num" id="cd">–</span>
+      </div>
+      <p class="prox-quando num" id="pQuando">–</p>
+      <p class="prox-nome" id="pNome">A carregar…</p>
+      <p class="prox-local" id="pLocal"></p>
+      <div class="prox-rodape">
+        <a class="btn btn-escuro" id="pMapa" href="#" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-pin"/></svg>Como chegar</a>
+      </div>
+    </div>
+    <p class="esp" id="esp" hidden></p>
+  </section>
+
+  <!-- ACESSOS RÁPIDOS -->
+  <nav aria-label="Acessos rápidos">
+    <div class="acessos">
+      <a class="ac" id="acMapa" href="#" target="_blank" rel="noopener">
+        <span class="ac-topo"><svg width="24" height="24" aria-hidden="true"><use href="#i-pin"/></svg><svg class="seta" width="18" height="18" aria-hidden="true"><use href="#i-sai"/></svg></span>
+        <span><b>Como chegar</b><small>Armazém A, Antanhol</small></span>
+      </a>
+      <button class="ac" type="button" aria-expanded="false" aria-controls="pDiz">
+        <span class="ac-topo"><svg width="24" height="24" aria-hidden="true"><use href="#i-cor"/></svg><svg class="seta" width="18" height="18" aria-hidden="true"><use href="#i-mais"/></svg></span>
+        <span><b>Dízimos e ofertas</b><small>IBAN e MB WAY</small></span>
+      </button>
+      <button class="ac" type="button" aria-expanded="false" aria-controls="pOra">
+        <span class="ac-topo"><svg width="24" height="24" aria-hidden="true"><use href="#i-msg"/></svg><svg class="seta" width="18" height="18" aria-hidden="true"><use href="#i-mais"/></svg></span>
+        <span><b>Pedido de oração</b><small>Vamos orar por você</small></span>
+      </button>
+      <a class="ac" href="#visita">
+        <span class="ac-topo"><svg width="24" height="24" aria-hidden="true"><use href="#i-brilho"/></svg><svg class="seta" width="18" height="18" aria-hidden="true"><use href="#i-seta"/></svg></span>
+        <span><b>Primeira vez?</b><small>O que esperar</small></span>
+      </a>
+    </div>
+
+    <div class="painel" id="pDiz" role="region" aria-label="Dízimos e ofertas" hidden>
+      <h3>Dízimos e ofertas</h3>
+      <p>Sua generosidade faz a Conexão Reino chegar a mais pessoas em Coimbra.</p>
+      <div class="dado"><div><p class="eyebrow">IBAN</p><code id="vIban"></code></div><button class="copiar" type="button" data-k="iban">Copiar</button></div>
+      <div class="dado"><div><p class="eyebrow">MB WAY</p><code id="vMbway"></code></div><button class="copiar" type="button" data-k="mbway">Copiar</button></div>
+    </div>
+    <div class="painel" id="pOra" role="region" aria-label="Pedido de oração" hidden>
+      <h3>Pedido de oração</h3>
+      <p>Você não está sozinho. Envie seu pedido por mensagem: nossa equipe vai orar por você.</p>
+      <a class="btn btn-bege" id="lnkOracao" href="#" target="_blank" rel="noopener">Enviar mensagem</a>
+    </div>
+  </nav>
+
+  <!-- PROGRAMAÇÃO -->
+  <section class="secao" aria-labelledby="progTit">
+    <p class="eyebrow">Agenda</p>
+    <h2 class="titulo" id="progTit">Programação</h2>
+    <div class="seg" role="tablist" aria-label="Programação">
+      <button role="tab" id="tSem" aria-controls="lSem" aria-selected="true">Semanal</button>
+      <button role="tab" id="tMes" aria-controls="lMes" aria-selected="false" tabindex="-1">Mês</button>
+    </div>
+    <div role="tabpanel" id="lSem" aria-labelledby="tSem"><ul class="lista" id="listaSem"></ul></div>
+    <div role="tabpanel" id="lMes" aria-labelledby="tMes" hidden><ul class="lista" id="listaMes"></ul></div>
+    <p class="nota">Fique atento aos stories: qualquer alteração na programação é avisada por lá.</p>
+  </section>
+
+  <!-- PRIMEIRA VEZ -->
+  <section class="secao" id="visita" aria-labelledby="visTit">
+    <div class="bege">
+      <p class="eyebrow">Primeira vez?</p>
+      <h2 class="titulo" id="visTit">Que bom que <i>você vem!</i></h2>
+      <ol class="passos">
+        <li><span>Venha como você está: não existe roupa certa.</span></li>
+        <li><span>Chegue uns minutinhos antes. A gente vai adorar receber você na porta.</span></li>
+        <li><span>Crianças e famílias são muito bem-vindas. <strong>Temos uma sala especial para os pequenos.</strong></span></li>
+        <li><span>Domingo, às 10h30, é um ótimo dia para começar.</span></li>
+      </ol>
+      <a class="btn btn-escuro" id="lnkAviso" href="#" target="_blank" rel="noopener">Avise que você vem</a>
+    </div>
+  </section>
+
+  <!-- AVALIAÇÃO NO GOOGLE -->
+  <section class="secao" aria-label="Avalie a igreja no Google">
+    <a class="avaliar" id="lnkAvaliar" href="#" target="_blank" rel="noopener">
+      <span class="tx">
+        <span class="estrelas" aria-hidden="true"><svg width="16" height="16"><use href="#i-estrela"/></svg><svg width="16" height="16"><use href="#i-estrela"/></svg><svg width="16" height="16"><use href="#i-estrela"/></svg><svg width="16" height="16"><use href="#i-estrela"/></svg><svg width="16" height="16"><use href="#i-estrela"/></svg></span>
+        <b>Já esteve com a gente? Avalie a igreja no Google</b>
+        <small>Sua avaliação sincera ajuda mais pessoas a nos encontrarem.</small>
+      </span>
+      <span class="ir" aria-hidden="true"><svg width="20" height="20"><use href="#i-seta"/></svg></span>
+    </a>
+  </section>
+</main>
+
+<footer>
+  <div class="col">
+    <ul class="redes" aria-label="Redes sociais">
+      <li id="rIg"><a href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></li>
+      <li id="rTt"><a href="#" target="_blank" rel="noopener" aria-label="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2.2 1.9 3.8 4 4.1v3.1c-1.5 0-2.9-.4-4-1.2v6.3a6 6 0 1 1-6-6c.3 0 .7 0 1 .1v3.2a2.9 2.9 0 1 0 2 2.7V3h3z"/></svg></a></li>
+      <li id="rWa" hidden><a href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path stroke-linejoin="round" d="M3.5 20.5l1.2-4.3A8.5 8.5 0 1 1 8 19.4z"/><path fill="currentColor" stroke="none" d="M9 8.5c0 3 3.5 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z"/></svg></a></li>
+      <li id="rYt" hidden><a href="#" target="_blank" rel="noopener" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path fill="currentColor" stroke="none" d="M10 9l5 3-5 3z"/></svg></a></li>
+    </ul>
+    <p class="arroba" id="arroba"></p>
+    <a class="morada" id="lnkMorada" href="#" target="_blank" rel="noopener"></a>
+    <p class="copy">© <span id="ano">2026</span> Conexão Reino</p>
+    <img class="simbolo" src="assets/favicon-192.png" width="192" height="192" alt="">
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* =====================================================================
+   DADOS DO SITE: tudo o que se edita está aqui.
+
+   COMO ATUALIZAR A AGENDA TODOS OS MESES (só trocar os eventos em M):
+     s / e : primeiro e último dia ("AAAA-MM-DD"; num evento de 1 dia, s = e)
+     n     : nome do evento        sub: frase curta
+     hora  : "HH:MM" ou "" (vazio mostra "horário a preencher")
+     sp    : true para o selo "Especial"
+   O nome do mês no separador, as datas e os eventos que já passaram
+   são calculados sozinhos.
+
+   PROGRAMAÇÃO SEMANAL (W): d = dia (0 = domingo, 1 = segunda ... 6 = sábado).
+   Todas as contas usam a hora de Portugal, mesmo para quem abre no Brasil.
+   ===================================================================== */
+const CONFIG = {
+  morada: "Estrada da Ponte 11, Armazém A, Antanhol, Coimbra",
+  instagram: "conexaoreino.pt",  // A CONFIRMAR
+  tiktok: "conexaoreino.pt",
+  whatsapp: "",                  // A PREENCHER: ex. "https://wa.me/351XXXXXXXXX" (o ícone aparece sozinho)
+  youtube: "",                   // A PREENCHER: ex. "https://www.youtube.com/@..."
+  iban: "PT50 0023 0000 4573 2491 9349 4",  // conta do pastor (titular a confirmar)
+  mbway: "",                     // A PREENCHER: ex. "+351 9XX XXX XXX"
+  avaliacaoGoogle: ""            // A PREENCHER: link de "Pedir avaliações" do perfil da igreja no Google
+                                 // (enquanto estiver vazio, o botão abre a igreja no Google Maps)
+};
+const W = [
+  { d: 0, hora: "10:30", n: "Culto de Ceia",  l: "Armazém A, Antanhol" },
+  { d: 1, hora: "19:30", n: "Estudo bíblico", l: "Armazém A, Antanhol" },
+  { d: 2, hora: "18:00", n: "Reino nas Ruas", l: "Praça do Sal" },
+  { d: 3, hora: "20:00", n: "Culto Tenda",    l: "Armazém A, Antanhol" }
+];
+const M = [
+  { s: "2026-12-12", e: "2026-12-13", n: "Aniversário da Igreja", sub: "Dois dias de celebração", hora: "", sp: true },
+  { s: "2026-12-20", e: "2026-12-20", n: "Cantata de Natal",      sub: "Venha com a família",     hora: "" },
+  { s: "2026-12-31", e: "2026-12-31", n: "Culto da Virada",       sub: "Entramos em 2027 juntos", hora: "" }
+];
+const AO_VIVO_HORAS = 2;
+/* ===================== fim dos dados ===================== */
+
+(function () {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const DN = ["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"];
+  const MESES = ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
+  const H = 36e5, DIA = 864e5;
+  const PRE = '<span class="pre">a preencher</span>';
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+  const fh = (h) => h.replace(":", "h");
+  const semMov = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Hora de Portugal como "relógio de parede" (números UTC = hora de Lisboa) */
+  const fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Lisbon", year:"numeric", month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit", second:"2-digit", hourCycle:"h23" });
+  const agora = () => { const p = {}; fmt.formatToParts(new Date()).forEach((x) => (p[x.type] = +x.value)); return Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second); };
+  const dia = (s) => { const [y, m, d] = s.split("-").map(Number); return Date.UTC(y, m - 1, d); };
+  const ms = (h) => (+h.slice(0, 2)) * H + (+h.slice(3)) * 6e4;
+  const d0 = (t) => t - (t % DIA);
+  const rotulo = (t, now) => { const k = Math.round((d0(t) - d0(now)) / DIA); return k === 0 ? "Hoje" : k === 1 ? "Amanhã" : DN[new Date(t).getUTCDay()]; };
+
+  /* Links */
+  const mapa = (q) => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+  const mapaIgreja = mapa(CONFIG.morada);
+  const igDm = CONFIG.instagram ? "https://ig.me/m/" + CONFIG.instagram : "";
+  ["acMapa", "lnkMorada"].forEach((id) => ($(id).href = mapaIgreja));
+  $("lnkMorada").textContent = CONFIG.morada;
+  $("lnkOracao").href = igDm; $("lnkAviso").href = igDm;
+  $("ano").textContent = new Date().getFullYear();
+  $("lnkAvaliar").href = CONFIG.avaliacaoGoogle || mapa("Igreja Conexão Reino, " + CONFIG.morada);
+  const redes = { rIg: CONFIG.instagram && "https://www.instagram.com/" + CONFIG.instagram + "/", rTt: CONFIG.tiktok && "https://www.tiktok.com/@" + CONFIG.tiktok, rWa: CONFIG.whatsapp, rYt: CONFIG.youtube };
+  Object.entries(redes).forEach(([id, u]) => { const li = $(id); if (u) { li.hidden = false; li.querySelector("a").href = u; } else li.hidden = true; });
+  if (CONFIG.tiktok) $("arroba").textContent = "@" + CONFIG.tiktok;
+
+  /* Dízimos */
+  let toastT;
+  const aviso = (m) => { const t = $("toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("on"), 1800); };
+  document.querySelectorAll(".copiar").forEach((b) => {
+    const k = b.dataset.k, v = CONFIG[k], el = $(k === "iban" ? "vIban" : "vMbway");
+    if (v) el.textContent = v; else { el.innerHTML = PRE; b.disabled = true; }
+    b.addEventListener("click", async () => {
+      const txt = k === "iban" ? v.replace(/\s/g, "") : v;
+      try { await navigator.clipboard.writeText(txt); b.textContent = "Copiado ✓"; b.classList.add("ok"); aviso("Copiado!"); }
+      catch (e) { b.textContent = "Copie à mão"; }
+      setTimeout(() => { b.textContent = "Copiar"; b.classList.remove("ok"); }, 1800);
+    });
+  });
+
+  /* Painéis: um de cada vez; Esc fecha */
+  const acs = document.querySelectorAll(".ac[aria-controls]");
+  acs.forEach((a) => a.addEventListener("click", () => {
+    const abrir = a.getAttribute("aria-expanded") !== "true";
+    acs.forEach((o) => { o.setAttribute("aria-expanded", "false"); $(o.getAttribute("aria-controls")).hidden = true; });
+    if (!abrir) return;
+    a.setAttribute("aria-expanded", "true");
+    const p = $(a.getAttribute("aria-controls")); p.hidden = false;
+    if (p.getBoundingClientRect().bottom > innerHeight) p.scrollIntoView({ block: "nearest", behavior: semMov() ? "auto" : "smooth" });
+  }));
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    const a = document.querySelector('.ac[aria-expanded="true"]'); if (a) { a.click(); a.focus(); }
+  });
+
+  /* Separadores */
+  const tabs = [$("tSem"), $("tMes")];
+  $("tMes").textContent = MESES[+M[0].s.slice(5, 7) - 1];
+  const ativar = (i, foco) => { tabs.forEach((t, j) => { const s = i === j; t.setAttribute("aria-selected", s); t.tabIndex = s ? 0 : -1; $(t.getAttribute("aria-controls")).hidden = !s; }); if (foco) tabs[i].focus(); };
+  tabs.forEach((t, i) => { t.addEventListener("click", () => ativar(i)); t.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); ativar(1 - i, true); } }); });
+
+  /* Agenda */
+  function proximo(now) {
+    let best = null;
+    for (const [i, e] of W.entries()) for (let k = -1; k < 8; k++) {
+      const t = d0(now) + k * DIA; if (new Date(t).getUTCDay() !== e.d) continue;
+      const ini = t + ms(e.hora); if (ini + AO_VIVO_HORAS * H > now) { if (!best || ini < best.t) best = { ...e, i, t: ini }; break; }
+    }
+    return best;
+  }
+  const fimEv = (e) => e.hora ? dia(e.e) + ms(e.hora) + AO_VIVO_HORAS * H : dia(e.e) + DIA;
+  const datas = (e) => { const a = +e.s.slice(8), b = +e.e.slice(8); return a === b ? String(a) : a + "–" + b; };
+  const diasSem = (e) => { const w = (s) => DN[new Date(dia(s)).getUTCDay()].slice(0, 3); return e.s === e.e ? w(e.s) : w(e.s) + " · " + w(e.e); };
+  const mesAbr = (e) => MESES[+e.s.slice(5, 7) - 1].slice(0, 3).toLowerCase();
+
+  function render() {
+    const now = agora(), p = proximo(now);
+    if (p) {
+      const vivo = now >= p.t, falta = p.t - now;
+      $("pQuando").textContent = vivo ? "A decorrer" : rotulo(p.t, now) + " · " + fh(p.hora);
+      $("pNome").textContent = p.n + (vivo ? " · começou às " + fh(p.hora) : "");
+      $("pLocal").textContent = p.l;
+      $("pMapa").href = p.l === "Praça do Sal" ? mapa("Praça do Sal, Coimbra") : mapaIgreja;
+      const cd = $("cd");
+      cd.classList.toggle("vivo", vivo);
+      if (vivo) cd.textContent = "Agora";
+      else { const d = Math.floor(falta / DIA), h = Math.floor((falta % DIA) / H), m = Math.floor((falta % H) / 6e4);
+        cd.textContent = "em " + (d > 0 ? d + "d " + h + "h" : h > 0 ? h + "h " + m + "min" : Math.max(1, m) + " min"); }
+    }
+
+    const evs = M.map((e) => ({ ...e, ini: dia(e.s), passou: fimEv(e) <= now, hoje: d0(now) >= dia(e.s) && d0(now) <= dia(e.e) }));
+    const pe = evs.find((e) => !e.passou);
+    const esp = $("esp");
+    if (pe) {
+      esp.hidden = false;
+      esp.innerHTML = '<svg width="14" height="14" aria-hidden="true"><use href="#i-estrela"/></svg><span>' + (pe.sp ? "Especial do mês: " : "Este mês: ") +
+        "<b>" + esc(pe.n) + "</b> · " + (pe.hoje ? "hoje" : datas(pe) + " " + mesAbr(pe)) + " · " + (pe.hora ? fh(pe.hora) : "horário " + PRE) + "</span>";
+    } else esp.hidden = true;
+
+    const ord = (d) => (d + 6) % 7;
+    $("listaSem").innerHTML = W.map((e, i) => [e, i]).sort((a, b) => ord(a[0].d) - ord(b[0].d)).map(([e, i]) => {
+      const at = p && p.i === i, vivo = at && now >= p.t;
+      const selo = at ? '<span class="selo">' + (vivo ? "Agora" : rotulo(p.t, now) === DN[e.d] ? "Próximo" : rotulo(p.t, now)) + "</span>" : "";
+      return '<li class="' + (at ? "ativo" : "") + '"' + (at ? ' aria-current="true"' : "") + '><div class="quando"><b>' + DN[e.d].slice(0, 3) + '</b><span class="num">' + fh(e.hora) + '</span></div>' +
+        '<div class="oque"><b>' + esc(e.n) + "</b><small>" + esc(e.l) + "</small></div>" + selo + "</li>";
+    }).join("");
+
+    $("listaMes").innerHTML = evs.map((e) => {
+      const at = e === pe;
+      const selo = e.passou ? '<span class="selo selo-foi">Já foi</span>' : e.hoje ? '<span class="selo">Hoje</span>' : e.sp ? '<span class="selo">Especial</span>' : at ? '<span class="selo">Próximo</span>' : "";
+      return '<li class="' + (at ? "ativo " : "") + (e.passou ? "passou" : "") + '"><div class="quando data"><b class="num">' + datas(e) + "</b><span>" + diasSem(e) + "</span></div>" +
+        '<div class="oque"><b>' + esc(e.n) + "</b><small>" + esc(e.sub) + " · " + (e.hora ? fh(e.hora) : "horário " + PRE) + "</small></div>" + selo + "</li>";
+    }).join("");
+  }
+
+  render();
+  setInterval(render, 30e3);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) render(); });
+})();
+</script>
+</body>
+</html>
